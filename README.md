@@ -12,6 +12,19 @@ ng serve
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
+
+``` bash 
+find . -name "._*" -delete
+ 
+```
+
+``` bash
+ng generate component features/dashboard/settings
+```
+
+``` bash
+find . -name "._*" -delete
+```
 ## Code scaffolding
 
 Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
@@ -199,4 +212,5 @@ src/app/
 - Test navigation: Home page -> Login page -> Authenticate -> Dashboard page.
 - Test Guard: Navigate directly to `/dashboard` while logged out to confirm auto-redirect to `/login`.
 - Verify dark theme styling, button styles, hover micro-animations, and general visual layouts.
+
 
