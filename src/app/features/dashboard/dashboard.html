@@ -1,0 +1,74 @@
+<div class="dashboard-view">
+  <!-- Header / Greeting -->
+  <header class="db-header">
+    <div class="db-greeting">
+      <h1>Developer Console</h1>
+      <p>Logged in as <span class="highlight">{{ authService.currentUser()?.name }}</span> ({{ authService.currentUser()?.email }})</p>
+    </div>
+  </header>
+
+  <!-- Key Metrics Row -->
+  <section class="metrics-row">
+    @for (stat of stats(); track stat.title) {
+      <app-card [title]="stat.title" [subtitle]="stat.desc" [hoverable]="true">
+        <div class="metric-value">{{ stat.count }}</div>
+      </app-card>
+    }
+  </section>
+
+  <!-- Main Grid / File mapping & instructions -->
+  <section class="main-db-grid">
+    <app-card title="Folder Structure Map" subtitle="Restructured File System Details" [hoverable]="false">
+      <div class="table-container">
+        <table class="db-table">
+          <thead>
+            <tr>
+              <th>File Name</th>
+              <th>Type</th>
+              <th>Scope</th>
+              <th>Detail</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (file of files(); track file.name) {
+              <tr>
+                <td class="file-name-cell">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="file-icon">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                  </svg>
+                  <span>{{ file.name }}</span>
+                </td>
+                <td><span class="badge-type">{{ file.type }}</span></td>
+                <td><span class="badge-status">{{ file.status }}</span></td>
+                <td class="file-info-cell">{{ file.info }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </app-card>
+
+    <app-card title="System Status" subtitle="Performance Metrics" [hoverable]="false">
+      <div class="system-stats">
+        <div class="sys-item">
+          <div class="sys-label">Hydration Engine</div>
+          <div class="sys-bar"><div class="sys-progress" style="width: 100%;"></div></div>
+          <div class="sys-value">SSR Active (Event Replay)</div>
+        </div>
+
+        <div class="sys-item">
+          <div class="sys-label">TS Path Mapping</div>
+          <div class="sys-bar"><div class="sys-progress" style="width: 100%;"></div></div>
+          <div class="sys-value">Active (4 aliases)</div>
+        </div>
+
+        <div class="sys-item">
+          <div class="sys-label">State Management</div>
+          <div class="sys-bar"><div class="sys-progress" style="width: 100%;"></div></div>
+          <div class="sys-value">Signals (Lighter footprint)</div>
+        </div>
+      </div>
+    </app-card>
+  </section>
+</div>

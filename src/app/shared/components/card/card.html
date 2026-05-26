@@ -1,0 +1,20 @@
+<div [class]="'card glass-panel' + (hoverable() ? ' card-hoverable' : '')">
+  @if (title() || subtitle()) {
+    <div class="card-header">
+      @if (title()) {
+        <h3 class="card-title">{{ title() }}</h3>
+      }
+      @if (subtitle()) {
+        <span class="card-subtitle">{{ subtitle() }}</span>
+      }
+    </div>
+  }
+  
+  <div class="card-body">
+    <ng-content></ng-content>
+  </div>
+  
+  <div class="card-footer">
+    <ng-content select="[card-footer]"></ng-content>
+  </div>
+</div>

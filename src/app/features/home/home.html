@@ -1,0 +1,56 @@
+<div class="home-view">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="badge-new">Angular Architecture Blueprint</span>
+      <h1 class="hero-title">Architecting Beautiful &amp; Scalable Web Apps</h1>
+      <p class="hero-description">
+        Experience a production-ready, industry-standard Angular folder structure built for large teams. Fully optimized with isolated core providers, reusable shared widgets, and lazy-loaded domain features.
+      </p>
+      <div class="hero-actions">
+        <app-button variant="primary" routerLink="/dashboard">Go to Dashboard</app-button>
+        <app-button variant="glass" routerLink="/login">Sign In</app-button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architectural Features Grid -->
+  <section class="features-section">
+    <div class="section-header">
+      <h2 class="section-title">Clean Architectural Boundaries</h2>
+      <p class="section-subtitle">Maintain absolute separation of concerns across your entire application</p>
+    </div>
+    
+    <div class="features-grid">
+      <app-card title="Core Services" subtitle="Singleton Layer">
+        <p>Houses application-wide singletons, global route guards, custom interceptors, and state definitions. Instantiated exactly once.</p>
+        <div class="card-tag">src/app/core</div>
+      </app-card>
+
+      <app-card title="Shared UI Elements" subtitle="Presentation Layer">
+        <p>Pure, atomic component structures, layout helpers, common utility pipes, and directive behaviors reusable across any view.</p>
+        <div class="card-tag">src/app/shared</div>
+      </app-card>
+
+      <app-card title="Domain Features" subtitle="Feature Layer">
+        <p>Domain-specific pages and routes. Completely independent units loaded on-demand using Angular lazy-loading engines.</p>
+        <div class="card-tag">src/app/features</div>
+      </app-card>
+    </div>
+  </section>
+
+  <!-- Interactive Signals Playground -->
+  <section class="interactive-playground">
+    <div class="playground-card glass-panel">
+      <div class="playground-info">
+        <h3>Angular Signals State</h3>
+        <p>Test reactive state using the custom button and card components.</p>
+      </div>
+      <div class="playground-controls">
+        <app-button variant="secondary" (btnClick)="decrement()" [disabled]="counter() === 0">-</app-button>
+        <span class="counter-display">{{ counter() }}</span>
+        <app-button variant="primary" (btnClick)="increment()">+</app-button>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,65 @@
+<div class="login-view">
+  <app-card class="login-card" [hoverable]="false">
+    <div class="login-header">
+      <h2>Welcome Back</h2>
+      <p>Log in to access your dashboard playground</p>
+    </div>
+
+    <form (ngSubmit)="onSubmit()" class="login-form">
+      @if (errorMessage()) {
+        <div class="error-banner">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span>{{ errorMessage() }}</span>
+        </div>
+      }
+
+      <div class="form-group">
+        <label for="username">Username</label>
+        <div class="input-wrapper">
+          <input
+            id="username"
+            name="username"
+            type="text"
+            placeholder="e.g. admin"
+            [ngModel]="username()"
+            (ngModelChange)="username.set($event)"
+            required
+            autocomplete="off"
+            [disabled]="loading()">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="name">Display Name (Optional)</label>
+        <div class="input-wrapper">
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="e.g. John Doe"
+            [ngModel]="name()"
+            (ngModelChange)="name.set($event)"
+            autocomplete="off"
+            [disabled]="loading()">
+        </div>
+      </div>
+
+      <app-button type="submit" variant="primary" [disabled]="loading()">
+        @if (loading()) {
+          <span class="spinner"></span>
+          <span>Authenticating...</span>
+        } @else {
+          <span>Sign In</span>
+        }
+      </app-button>
+    </form>
+
+    <div card-footer class="login-footer">
+      <a routerLink="/">Back to Home</a>
+    </div>
+  </app-card>
+</div>
