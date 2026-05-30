@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+:root {
+  /* Base font family */
+  --font-family-base: "Manrope", sans-serif;
+
+  /* Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Border radius scale */
+  --radius-pill: 9999px;  /* fully rounded — pill buttons, badges */
+  --radius-lg:   16px;    /* cards, large containers */
+  --radius-md:   8px;     /* inputs, small cards */
+  --radius-sm:   4px;     /* tags, inline chips */
+}
+
+// SCSS aliases
+$font-family-base: var(--font-family-base);
+
+$font-weight-regular: var(--font-weight-regular);
+$font-weight-medium: var(--font-weight-medium);
+$font-weight-semibold: var(--font-weight-semibold);
+
+$radius-pill: var(--radius-pill);
+$radius-lg:   var(--radius-lg);
+$radius-md:   var(--radius-md);
+$radius-sm:   var(--radius-sm);

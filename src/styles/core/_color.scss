@@ -1,0 +1,69 @@
+:root {
+  /* Neutral */
+  --color-white: #ffffff;
+  --color-bg-grey: #f3f3f3;
+  --color-black: #000000;
+
+  /* Brand */
+  --color-blue: #007dd6;
+  --color-green: #13c04d;
+  --color-success: #009964;
+  --color-orange: #f4940e;
+  --color-red: #ee3b3d;
+  --color-yellow: #ffc107;
+  --color-dark-green: #265246;
+  --color-blue-strong: #2264f4;
+  --color-light-blue-strong: #2264f426;
+  --color-light-blue-alt: #0095ff26;
+
+  /* Semantic light */
+  --color-light-blue: #e0effa;
+  --color-light-green: #f1fef5;
+  --color-light-success: #e6f7f2;
+  --color-light-orange: #fefce8;
+  --color-light-red: #fef2f2;
+
+  // Neutral
+  --color-grey: #616b7c;
+  --color-text-primary: #101828;
+  --color-text-secondary: #344054;
+  --color-text-muted: #98a2b3;
+
+  // Border
+  --color-border: #bbbbbb;
+  --color-border-light: #f0f2f5;
+  --color-border-neutral: #e6e8ec;
+  --color-border-subtle: #f2f4f7;
+}
+
+// SCSS aliases for convenience within SCSS files
+$color-white: var(--color-white);
+$color-bg-grey: var(--color-bg-grey);
+$color-black: var(--color-black);
+
+$color-blue: var(--color-blue);
+$color-green: var(--color-green);
+$color-success: var(--color-success);
+$color-orange: var(--color-orange);
+$color-red: var(--color-red);
+$color-yellow: var(--color-yellow);
+$color-dark-green: var(--color-dark-green);
+
+$color-blue-strong: var(--color-blue-strong);
+$color-light-blue-strong: var(--color-light-blue-strong);
+$color-light-blue-alt: var(--color-light-blue-alt);
+
+$color-light-blue: var(--color-light-blue);
+$color-light-green: var(--color-light-green);
+$color-light-success: var(--color-light-success);
+$color-light-orange: var(--color-light-orange);
+$color-light-red: var(--color-light-red);
+
+$color-grey: var(--color-grey);
+$color-text-primary: var(--color-text-primary);
+$color-text-secondary: var(--color-text-secondary);
+$color-text-muted: var(--color-text-muted);
+$color-border: var(--color-border);
+$color-border-light: var(--color-border-light);
+$color-border-neutral: var(--color-border-neutral);
+$color-border-subtle: var(--color-border-subtle);

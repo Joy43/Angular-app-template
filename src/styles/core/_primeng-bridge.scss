@@ -1,0 +1,38 @@
+:root {
+  // --- Primary / Brand -------------------------------------------------------
+  --primary-color: var(--color-blue);
+  --primary-color-text: var(--color-white);
+
+  // --- Surface ---------------------------------------------------------------
+  --surface-ground: var(--color-bg-grey);
+  --surface-card: var(--color-white);
+  --surface-overlay: var(--color-white);
+  --surface-border: var(--color-bg-grey);
+  --surface-hover: var(--color-light-blue);
+
+  // --- Text ------------------------------------------------------------------
+  --text-color: var(--color-black);
+
+  // --- Status / Severity -----------------------------------------------------
+  --green-500: var(--color-green);
+  --yellow-500: var(--color-orange);
+  --red-500: var(--color-red);
+  --blue-500: var(--color-blue);
+
+  // --- Font ------------------------------------------------------------------
+  --font-family: var(--font-family-base);
+
+  // --- Blue Scale (for hover, focus, active states) --------------------------
+  --blue-50: var(--color-light-blue);
+  --blue-200: #99ccf0;
+  --blue-600: #0066b3;
+  --blue-700: #005494;
+
+  // --- Green Scale -----------------------------------------------------------
+  --green-600: #0fa640;
+  --green-700: #0d8f37;
+
+  // --- Red Scale -------------------------------------------------------------
+  --red-600: #d63031;
+  --red-700: #b52626;
+}
